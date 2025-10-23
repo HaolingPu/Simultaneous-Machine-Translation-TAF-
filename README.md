@@ -1,6 +1,6 @@
 # TAF
 
-This is the repository for the NAACL 2025 paper "Anticipating Future with Large Language Model for Simultaneous Machine Translation". 
+This is the repository for the Anticipating Future with Large Language Model for Simultaneous Machine Translation. 
 
 ## Environment
 
@@ -111,4 +111,4 @@ If you find this work useful, please cite it as follows:
 
 ## Contact
 
-If you have any questions, please contact me at siqiouya@andrew.cmu.edu or raise GitHub issues.
+If you have any questions, please contact me at haolingp@andrew.cmu.edu or raise GitHub issues.
