@@ -1,4 +1,49 @@
-# TAF
+# TAF: Translation by Anticipating Future
+
+Research project at Carnegie Mellon University | Professor Li's Lab
+---
+
+## 📖 Overview
+
+**Translation by Anticipating Future (TAF)** is a novel simultaneous machine translation method inspired by human interpreters' ability to forecast future words before hearing them.
+
+TAF uses a **Large Language Model (LLM)** to predict future source words, enabling the translation model to make more informed decisions without introducing excessive risk. This approach achieves superior translation quality while maintaining low latency.
+
+- ✅ **Best quality-latency trade-off** among SMT baselines
+- ✅ **Up to 5 BLEU points improvement** at the same latency (three words)
+- ✅ Evaluated on **four language directions**
+- ✅ Outperforms existing SMT methods
+
+---
+## 💡 Core Idea
+
+Traditional SMT methods rely only on:
+- Partial utterances already received
+- Generated hypothesis so far
+
+**TAF introduces:**
+- **Future word prediction** using LLM
+- **Opportunistic translation** strategy
+- **Low-risk anticipation** mechanism
+
+Inspired by human interpreters who anticipate what speakers will say next, TAF bridges the gap between human interpretation techniques and machine translation.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** PyTorch, Fairseq
+- **Core Model:** Large Language Model (LLM) for future prediction
+- **Translation Model:** Transformer-based SMT
+- **Languages:** Python 3.8+
+- **Key Libraries:** 
+  - `transformers` - LLM integration
+  - `fairseq` - SMT framework
+  - `sacrebleu` - Evaluation metrics
+  - `sentencepiece` - Tokenization
+
+---
+
 
 This is the repository for the Anticipating Future with Large Language Model for Simultaneous Machine Translation. 
 
